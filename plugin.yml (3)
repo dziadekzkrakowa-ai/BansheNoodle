@@ -1,0 +1,16 @@
+name: BansheNoodle
+version: '${project.version}'
+main: pl.banshels.noodle.BansheNoodle
+api-version: '1.21'
+description: Swiat noodle i komenda /noodle
+commands:
+  noodle:
+    description: Teleportuje na swiat noodle
+    usage: /noodle
+permissions:
+  banshels.noodle:
+    description: Pozwala uzywac /noodle (teleport na swiat noodle)
+    default: true
+  banshels.noodle.admin:
+    description: Pozwala uzywac /noodle install
+    default: op
